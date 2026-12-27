@@ -1,4 +1,4 @@
-# Hello there <img src="./oblate-neko-ball.png" alt="Oblate neko ball" height="40" />
+# Hello there <img src="./oblate-neko-ball.png" alt="Oblate neko ball" height="32" align="right" />
 
 > My username can be pronounced as _pero-pero-nya_.
 
