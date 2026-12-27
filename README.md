@@ -2,4 +2,4 @@
 
 > My username can be pronounced as _pero-pero-nya_.
 
-An oblate neko ball bonked by 🍳 that loves to eat 🫐, make 🍸, and play 🎱.
+An oblate **neko ball** bonked by 🍳 that loves to eat 🫐, make 🍸, and play 🎱.
